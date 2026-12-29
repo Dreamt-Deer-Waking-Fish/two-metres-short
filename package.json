@@ -1,0 +1,20 @@
+{
+  "name":"two-metres-short",
+  "private":true,
+  "type":"module",
+  "version":"1.0.0",
+  "description":"A tactile puzzle about fences, examples and mathematical proof.",
+  "scripts": {
+    "test": "node --test verification/*.test.mjs",
+    "start": "node serve.mjs",
+    "pack:offline": "node pack.mjs",
+    "test:journey": "node verification/journey.cjs",
+    "test:access": "node verification/access.cjs"
+  },
+  "engines": {"node": ">=22"},
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1"
+  }
+}
